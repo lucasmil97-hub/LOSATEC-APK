@@ -2,20 +2,22 @@
 
 Canal público de distribuição do **LOSATEC Launcher**, aplicativo Android usado nos coletores da FR Distribuição. Os instaladores assinados ficam em **Releases → Assets**.
 
-**[Baixar LOSATEC Launcher 1.5.16 para Android](https://github.com/lucasmil97-hub/LOSATEC-APK/releases/download/v1.5.16/LOSATEC-Launcher-1.5.16-Release.apk)**
+**[Baixar LOSATEC Launcher 1.5.17 para Android](https://github.com/lucasmil97-hub/LOSATEC-APK/releases/download/v1.5.17/LOSATEC-Launcher-1.5.17-Release.apk)**
 
 | Dados da release | Valor |
 | --- | --- |
-| Tag | `v1.5.16` |
-| Arquivo | `LOSATEC-Launcher-1.5.16-Release.apk` |
-| Código de versão | `34` |
+| Tag | `v1.5.17` |
+| Arquivo | `LOSATEC-Launcher-1.5.17-Release.apk` |
+| Código de versão | `35` |
 | Pacote | `com.losatec.launcher` |
 | Requisito | Android 10 ou superior |
-| SHA-256 do APK | `bff0629db36d8add22dce61dd10af15e32eff94ce8cd9ded1c9226f3464934b3` |
+| SHA-256 do APK | `3f93f87c79126ad616ef30d721ce75e03ccad8450cddbe1d9bee5d1e603e8788` |
 
-[Notas da versão](https://github.com/lucasmil97-hub/LOSATEC-APK/releases/tag/v1.5.16) · [Todas as releases](https://github.com/lucasmil97-hub/LOSATEC-APK/releases)
+[Notas da versão](https://github.com/lucasmil97-hub/LOSATEC-APK/releases/tag/v1.5.17) · [Todas as releases](https://github.com/lucasmil97-hub/LOSATEC-APK/releases)
 
-## O que mudou na 1.5.16
+## O que mudou na 1.5.17
+
+O login por matrícula e PIN agora é obrigatório para qualquer número de coletor antes de abrir os aplicativos. Na primeira instalação, use o escudo ADM para configurar o Guardian por QR.
 
 O Launcher exige novo PIN após reiniciar o coletor e na virada do dia em Brasília. A sessão seguinte ganha uma nova entrada no histórico do Guardian. Quando há encerramento remoto autorizado, o Launcher também verifica a revogação ao recuperar a conexão. A virada do dia foi validada no COLETOR 65 com o WMS aberto no Chrome.
 
@@ -31,7 +33,7 @@ O Launcher exige novo PIN após reiniciar o coletor e na virada do dia em Brasí
 No PowerShell, execute o comando na pasta do arquivo e compare o resultado com o SHA-256 da tabela acima.
 
 ```powershell
-Get-FileHash .\LOSATEC-Launcher-1.5.16-Release.apk -Algorithm SHA256
+Get-FileHash .\LOSATEC-Launcher-1.5.17-Release.apk -Algorithm SHA256
 ```
 
 ## Manutenção

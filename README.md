@@ -1,110 +1,41 @@
-# LOSATEC Launcher — Versão 1.5.3
+# LOSATEC APK
 
-**Versão:** 1.5.3  
-**VersionCode:** 21  
-**Plataforma:** Android  
-**Desenvolvido por Lucas Oliveira**
+Canal público de distribuição do **LOSATEC Launcher**, aplicativo Android usado nos coletores da FR Distribuição. Os instaladores assinados ficam em **Releases → Assets**.
 
-## 🚀 Novidades da versão 1.5.3
+**[Baixar LOSATEC Launcher 1.5.16 para Android](https://github.com/lucasmil97-hub/LOSATEC-APK/releases/download/v1.5.16/LOSATEC-Launcher-1.5.16-Release.apk)**
 
-Esta atualização apresenta melhorias na organização das configurações administrativas, personalização da tela inicial, segurança e experiência de utilização do LOSATEC Launcher.
+| Dados da release | Valor |
+| --- | --- |
+| Tag | `v1.5.16` |
+| Arquivo | `LOSATEC-Launcher-1.5.16-Release.apk` |
+| Código de versão | `34` |
+| Pacote | `com.losatec.launcher` |
+| Requisito | Android 10 ou superior |
+| SHA-256 do APK | `bff0629db36d8add22dce61dd10af15e32eff94ce8cd9ded1c9226f3464934b3` |
 
-### 1. Painel ADM reorganizado
+[Notas da versão](https://github.com/lucasmil97-hub/LOSATEC-APK/releases/tag/v1.5.16) · [Todas as releases](https://github.com/lucasmil97-hub/LOSATEC-APK/releases)
 
-- Título atualizado de **Painel Administrativo** para **Painel ADM**.
-- Interface mais limpa, moderna e organizada.
-- Painel principal dedicado à configuração da tela inicial padrão e ao gerenciamento dos aplicativos autorizados.
-- Novo botão de engrenagem para acessar as **Configurações Avançadas**.
+## O que mudou na 1.5.16
 
-### 2. Nova tela de Configurações Avançadas
+O Launcher exige novo PIN após reiniciar o coletor e na virada do dia em Brasília. A sessão seguinte ganha uma nova entrada no histórico do Guardian. Quando há encerramento remoto autorizado, o Launcher também verifica a revogação ao recuperar a conexão. A virada do dia foi validada no COLETOR 65 com o WMS aberto no Chrome.
 
-As principais ferramentas de personalização foram reunidas em uma tela exclusiva:
+## Instalar ou atualizar
 
-- Papel de parede.
-- Personalização dos aplicativos.
-- Controle de teclas físicas.
-- Alteração da senha administrativa.
+1. Abra o link de download no coletor ou transfira o APK para ele. Na página da release, selecione o arquivo com extensão `.apk` em **Assets**.
+2. Abra o APK e confirme a instalação. Em aparelho já configurado, escolha **Atualizar** para preservar os dados locais. Se o Android indicar conflito de assinatura, confira a origem do APK instalado com o ADM antes de prosseguir.
+3. Em coletor novo, selecione o Launcher como tela inicial, configure os aplicativos permitidos no ADM e leia o QR do equipamento para vincular o aparelho ao Guardian.
+4. Faça login com a matrícula e o PIN. No primeiro acesso, solicite ao ADM o código temporário para criar o PIN. Confirme o identificador do aparelho e a primeira comunicação no Guardian.
 
-Todas as funcionalidades permanecem protegidas pelo acesso administrativo.
+## Conferir o download
 
-### 3. Personalização da tela inicial
+No PowerShell, execute o comando na pasta do arquivo e compare o resultado com o SHA-256 da tabela acima.
 
-- Ajuste do tamanho dos ícones dos aplicativos.
-- Personalização do tamanho dos nomes dos aplicativos.
-- Configuração do espaçamento.
-- Ajuste da quantidade de aplicativos por linha.
-- Opção para restaurar os valores padrão.
+```powershell
+Get-FileHash .\LOSATEC-Launcher-1.5.16-Release.apk -Algorithm SHA256
+```
 
-As preferências são armazenadas para utilização após reiniciar o dispositivo.
+## Manutenção
 
-### 4. Melhorias no papel de parede
+O código e o fluxo de assinatura ficam no **LOSATEC-APP**. Para publicar uma nova versão, obtenha o APK assinado do build aprovado, crie a tag correspondente neste repositório, anexe o APK à release e atualize o link, o código de versão e o SHA-256 deste README.
 
-- Seleção de imagens por Arquivos, Google Fotos ou outros provedores disponíveis no Android.
-- Pré-visualização antes da aplicação.
-- Ajuste da intensidade da sobreposição escura.
-- Aplicação do papel de parede conforme os recursos disponíveis no dispositivo.
-- Opção para remover o papel de parede e restaurar o fundo padrão.
-
-### 5. Controle de teclas físicas
-
-- Identificação das teclas físicas pressionadas.
-- Exibição de `keyCode` e `scanCode`.
-- Configuração de bloqueio de teclas suportadas.
-- Gerenciamento e restauração das configurações.
-
-**Observação:** o bloqueio depende das permissões do Android e dos eventos recebidos pelo Launcher. Não representa bloqueio global das teclas do aparelho.
-
-### 6. Segurança administrativa
-
-- Nova opção para alterar a senha administrativa.
-- Validação da senha atual antes da alteração.
-- Possibilidade de cadastrar senhas de diferentes comprimentos, sem exigência fixa de oito caracteres.
-- Confirmação da nova senha e preservação das demais configurações.
-
-### 7. Notificações superiores
-
-As mensagens internas do aplicativo agora são apresentadas na parte superior da tela.
-
-- Confirmações de sucesso.
-- Avisos e informações.
-- Mensagens de erro.
-- Visualização sem precisar rolar até o final da página.
-
-### 8. Identidade visual preservada
-
-- Mantido o tema original LOSATEC.
-- Rodapé da tela inicial exibindo somente o escudo.
-- Interface adaptada para coletores de dados e dispositivos Android compatíveis.
-- Preservado o gerenciamento dos aplicativos autorizados.
-
----
-
-## 📦 Instalação e atualização
-
-**Nova instalação**
-
-1. Baixe o APK disponibilizado nesta Release.
-2. Abra o arquivo no dispositivo Android.
-3. Autorize a instalação, quando solicitado.
-4. Abra o LOSATEC e realize a configuração administrativa.
-5. Defina o LOSATEC como aplicativo de tela inicial padrão.
-
-**Atualização de versão anterior**
-
-Instale o APK 1.5.3 sobre a versão existente, sem desinstalar o aplicativo, desde que a assinatura seja compatível.
-
-As configurações e preferências já salvas deverão ser preservadas.
-
-## 🔒 Informações importantes
-
-- Não exige restauração de fábrica para instalação convencional.
-- As configurações administrativas são protegidas por senha.
-- O uso deve respeitar as permissões e limitações de segurança do Android.
-- O módulo Guardian permanece preservado internamente, sem exibição de seu card administrativo.
-- Recomenda-se validar a atualização em um dispositivo de teste antes da implantação em massa.
-
----
-
-© 2026 LOSATEC — Todos os direitos reservados.
-
-**Desenvolvido por Lucas Oliveira | Versão 1.5.3**
+[Código-fonte e instruções de build](https://github.com/lucasmil97-hub/LOSATEC-APP) · [Documentação operacional do Guardian](https://github.com/lucasmil97-hub/LOSATEC-GUARDIAN/tree/feat/guardian-v18-qr-cofre)
